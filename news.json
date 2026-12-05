@@ -1,12 +1,145 @@
 {
- "updated": "2026-12-04T21:44:15.643635Z",
+ "updated": "2026-12-05T03:13:11.252257Z",
  "items": [
+  {
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-05T02:34:15Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-05T02:08:26Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-05T02:00:24Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-05T01:32:28Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Second US judge blocks Trump's plan to build giant arch",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-05T01:32:05Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Tech Now",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-05T01:00:00Z",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Murphy calls foul on himself in classy display of sportsmanship",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-05T00:51:24Z",
+   "link": "https://www.bbc.co.uk/sport/snooker/videos/cw33gjemp461o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-05T00:05:29Z",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-04T23:45:37Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-04T23:36:57Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-04T23:32:35Z",
+   "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+  },
+  {
+   "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-04T23:23:04Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Mayor Luke Campbell quits Reform UK",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-04T23:19:32Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-04T22:57:28Z",
+   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+  },
+  {
+   "title": "Drugs aren’t good for everyone",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-04T22:57:14Z",
+   "link": "https://www.theverge.com/tldr/1050779/dare-for-adults"
+  },
+  {
+   "title": "European giants eye Donnarumma - Saturday's gossip",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-04T22:51:24Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-04T22:26:29Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Biting row in heavyweight bout before McKenna defends title",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-04T22:18:42Z",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo?at_medium=RSS&at_campaign=rss"
+  },
   {
    "title": "Trump posthumously pardons jazz legend Billie Holiday",
    "source": "BBC NEWS",
    "topic": "world",
-   "published": "2026-12-04T21:35:48Z",
+   "published": "2026-12-04T21:55:57Z",
    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-04T21:42:36Z",
+   "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
   },
   {
    "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
@@ -23,39 +156,11 @@
    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-04T21:13:36Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-04T21:00:52Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-04T20:54:46Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Chancellor confirms £1.2bn miners' pension cash move",
    "source": "BBC NEWS",
    "topic": "uk",
    "published": "2026-12-04T20:51:29Z",
    "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Woods still off the pace in comeback tournament",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-04T20:50:21Z",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -86,13 +191,6 @@
    "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-04T20:13:49Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
    "source": "EUROGAMER",
    "topic": "gaming",
@@ -108,8 +206,8 @@
   },
   {
    "title": "State pension and child maintenance sites back online after cyber-attack",
-   "source": "BBC NEWS",
-   "topic": "uk",
+   "source": "BBC BUSINESS",
+   "topic": "business",
    "published": "2026-12-04T19:29:18Z",
    "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
   },
@@ -121,25 +219,11 @@
    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
   },
   {
-   "title": "Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-04T19:24:07Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq62pvplynedo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
    "source": "EUROGAMER",
    "topic": "gaming",
    "published": "2026-12-04T19:12:30Z",
    "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame"
-  },
-  {
-   "title": "Fans will start to trust me when Man Utd win games - Pochettino",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-04T18:49:00Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -170,13 +254,6 @@
    "link": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush"
   },
   {
-   "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-04T17:53:03Z",
-   "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
-  },
-  {
    "title": "Pokemon Card Game December 2026 Merchandise Revealed",
    "source": "POKEGUARDIAN",
    "topic": "pokemon",
@@ -184,25 +261,11 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXNkS3BHR3NFTXlWMzVUMkxmS0FOS1NHc0hfMXpNeEJWRlJGR2h0Z0lCRGR1NGoyUEJibkpyb1AzNmZfaWRhRHIxdkdhYktabi1xRWxSRnMxWk9SME9hbHVmQll0aUpiQk5zaUt3SVRScWRQaG9VNENCQ2pVS091MXhTRTljN2xOd0FhbmFsT2dnaU0?oc=5"
   },
   {
-   "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-04T17:39:13Z",
-   "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Reform deputy calls for transparency after zoo award",
    "source": "BBC SCIENCE",
    "topic": "science",
    "published": "2026-12-04T17:37:23Z",
    "link": "https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-04T17:10:22Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
@@ -226,34 +289,6 @@
    "link": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date"
   },
   {
-   "title": "No Italian scorer in Serie A - a quirk or a warning?",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-04T16:26:00Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Wales ready to deliver in World Cup play-off",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-04T16:19:28Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Sonos adds iPhone home screen widgets to its iOS app",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-04T16:00:12Z",
-   "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
-  },
-  {
-   "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-04T16:00:00Z",
-   "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix"
-  },
-  {
    "title": "High school warns of ongoing financial pressure",
    "source": "BBC NORFOLK",
    "topic": "local",
@@ -273,13 +308,6 @@
    "topic": "business",
    "published": "2026-12-04T15:31:24Z",
    "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Jensen Huang’s testimony does not compute",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-04T15:03:43Z",
-   "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
   },
   {
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -338,20 +366,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Designer Sir Paul Smith pledges estate to foundation",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-04T12:37:44Z",
-   "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-04T12:17:21Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
    "source": "THE VERGE",
    "topic": "ai",
@@ -408,13 +422,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qNXZFWmtNNk1nalRnaWJsMHBOUnRWQnNZTHhpMHA2bTBZek1GeDloOTFlcmJVUGtLY3haWG9sTm93OUYtaGl6MzdHdHUwMU9xQnNLNFQ0X0c0RDlGRTA1aWdMcVJ1dzA?oc=5"
   },
   {
-   "title": "Why people see totally different social media comments",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-04T00:14:54Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Silicon Valley, is this your king?",
    "source": "THE VERGE",
    "topic": "ai",
@@ -427,13 +434,6 @@
    "topic": "ai",
    "published": "2026-12-03T22:59:14Z",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-  },
-  {
-   "title": "The biggest revelations of Jensen Huang's week in Washington",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-03T22:51:27Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
