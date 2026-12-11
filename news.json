@@ -1,173 +1,446 @@
 {
- "updated": "2026-12-10T07:46:26.833547Z",
+ "updated": "2026-12-11T00:52:37.873559Z",
  "items": [
   {
-   "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+   "title": "The Game Awards 2026: All the biggest news and trailers",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-11T00:30:00Z",
+   "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+  },
+  {
+   "title": "Professional footballers face 'double the risk' of motor neurone disease",
    "source": "BBC SPORT",
    "topic": "sport",
-   "published": "2026-12-25T15:36:25Z",
-   "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC"
+   "published": "2026-12-11T00:18:04Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "What Jensen Huang's $1 Nvidia salary actually means",
+   "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-11T00:11:25Z",
+   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Why packaging is becoming collectable",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-11T00:02:31Z",
+   "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Should you always go to work socials?",
    "source": "BBC BUSINESS",
    "topic": "business",
-   "published": "2026-12-10T07:44:17Z",
-   "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss"
+   "published": "2026-12-11T00:01:36Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Firefighters continue battling holiday park blaze with guests offered refunds",
+   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-11T00:00:21Z",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Could Fury-AJ superfight signal new era for boxing?",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-11T00:00:15Z",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-10T23:55:41Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-10T23:39:26Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-10T23:23:08Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Khelif considered quitting boxing after Olympic gender row",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-10T22:30:49Z",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cqe85jnz0054o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ex-UFC fighters charged with match-fixing",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-10T22:28:56Z",
+   "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Looking back at the career of American Pie singer Don McLean",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-10T22:16:10Z",
+   "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The Odyssey 4K Blu-ray is supposed to look that way",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-10T22:01:48Z",
+   "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice"
+  },
+  {
+   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-10T21:59:56Z",
+   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  {
+   "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-10T21:57:50Z",
+   "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026"
+  },
+  {
+   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-10T21:28:16Z",
+   "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+  },
+  {
+   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-10T21:17:19Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-10T21:08:33Z",
+   "link": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-10T21:05:53Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "BBC Inside Science",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-10T21:00:00Z",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-10T20:21:05Z",
+   "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "[PSA 10]Fukuoka's Pikachu P [SV-P 289](Special Box \"Pokemon Center Fukuoka\")",
+   "source": "SNKRDUNK",
+   "topic": "pokemon",
+   "published": "2026-12-10T20:19:47Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMmNjVVBKWWZQQ2tZVmQ3aWVCOURteGdBY3NnQ0VJdUxJemZEdEoyMTFMNTY5bmNjaXk3QV9zdjA1RHFSd0NWYWRBM1dLQWtOTjF4NUxnb3g5MVF4RGwxRXdqYS12SEZTMmpZamhzX0JrYkZLN21abkYxWDBFUnY3enI3TFRkZTM1S2tKOXIzZlpTT3JkRUhsc3IyX1VOR211aWxWSmNTR25Fb2x4VW5fZENzcEQ3TWRQNE44U29KM2o3c2h0SDFMNzhjY1hyWF91OWc?oc=5"
+  },
+  {
+   "title": "See if you can solve the GCHQ Christmas card challenge",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-10T20:12:24Z",
+   "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The FCC has failed to whack DJI’s latest mole",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-10T20:00:01Z",
+   "link": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban"
+  },
+  {
+   "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-10T19:57:46Z",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Construction jobs shielded as visa rules tightened further",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-10T19:49:11Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "source": "ARS TECHNICA",
+   "topic": "ai",
+   "published": "2026-12-10T19:48:22Z",
+   "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/"
+  },
+  {
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "source": "THE VERGE",
+   "topic": "ai",
+   "published": "2026-12-10T19:29:32Z",
+   "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+  },
+  {
+   "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-10T19:28:58Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-10T19:23:11Z",
+   "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Firefighters extinguish blaze at holiday park",
    "source": "BBC NORFOLK",
    "topic": "local",
-   "published": "2026-12-10T07:41:25Z",
+   "published": "2026-12-10T19:20:46Z",
    "link": "https://www.bbc.co.uk/news/articles/c8dx1dz3xw6zo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Taylor honoured with Lifetime Achievement award",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-10T07:30:49Z",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-10T07:01:05Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+   "title": "Lords back first stage of Parliament restoration due to cost £3bn",
    "source": "BBC NEWS",
    "topic": "uk",
-   "published": "2026-12-10T06:58:20Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+   "published": "2026-12-10T18:29:24Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck86824l03n9o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-10T06:56:12Z",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss"
+   "title": "Drone captures devastation of holiday park fire",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-10T18:01:36Z",
+   "link": "https://www.bbc.co.uk/news/videos/cjvg2eqd65v9o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Who am I? Plus today's other quizzes",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-10T06:37:53Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6vg2zegee3po?at_medium=RSS&at_campaign=rss"
+   "title": "Cryptography for normies",
+   "source": "THE VERGE",
+   "topic": "ai",
+   "published": "2026-12-10T17:37:01Z",
+   "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
   },
   {
-   "title": "Can you trim your Christmas food bill?",
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "source": "ARS TECHNICA",
+   "topic": "ai",
+   "published": "2026-12-10T17:25:57Z",
+   "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
+  },
+  {
+   "title": "Football fans raise £35k after Clement cancer shock",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-10T17:23:49Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm8792p81qg3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "ChatGPT spots man is having stroke in chat about tech support",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-10T16:09:02Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The Pokémon TCG Charizard ex Special Collection is close to market price on Amazon — save over $10",
+   "source": "MASHABLE",
+   "topic": "pokemon",
+   "published": "2026-12-10T15:35:09Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUdlVVE3LTZqeTE3aHhaX09lbzk2S0psb1ZiVlBDeUNhVWFROGNaR293LUpKQ0Y3M0JISVFyNjhjaTEzelA5RjlKblBYbHFjRVlEQ09ZY1pZb1ZZYi1pbVRSeklILWVXZUU3SDVPTHZSVjZ6QS10anlfYjJVcm54RFk4THBJbW9n?oc=5"
+  },
+  {
+   "title": "Ram raiders target luxury Knightsbridge store ‘to steal £50,000 of Pokemon cards’",
+   "source": "LONDON EVENING STANDARD",
+   "topic": "pokemon",
+   "published": "2026-12-10T15:33:47Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkptMzI0ZWprY3lLYnE5aU5OMUFSbFVzZndRVFlFVTZqR25lZzI3OGVjSVRpYXRvazE2NVdOWWpBNGhPb3hWUEpvT19zdzhORUQ3c1dBdjdJUTh4V2J0cVJ3SFRCRV9nSThMZEZCVG1zdUkzVzRZMS1KbEN2Uk5hSmR0VEF1Q1RlWUxYbzZ0Yy1YWWNuXzBJcEJKWnQwQQ?oc=5"
+  },
+  {
+   "title": "Woman claims £12m lottery prize after ticket thrown in bin",
    "source": "BBC BUSINESS",
    "topic": "business",
-   "published": "2026-12-10T06:19:52Z",
-   "link": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss"
+   "published": "2026-12-10T15:32:07Z",
+   "link": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Football unites behind Norwich City boss Clement",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-10T06:19:22Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqrmgpgwdglro?at_medium=RSS&at_campaign=rss"
+   "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-10T15:18:20Z",
+   "link": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr"
   },
   {
-   "title": "Regular gaming may help visual skills, study suggests",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-10T06:19:21Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm93r62de53po?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Community feline hopes to be the cat's whiskers",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-10T06:18:54Z",
-   "link": "https://www.bbc.co.uk/news/articles/c804wx1wvx6vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "'Inadequate' care home put in special measures",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-10T06:18:24Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9gklp5gmx6po?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Controversial 433-home scheme faces next hurdle",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-10T06:18:03Z",
-   "link": "https://www.bbc.co.uk/news/articles/cvze7204dgj8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Homelessness goes up by 645% across borough",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-10T06:16:23Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6n0lpnq1jwxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Rizwan claims Pakistan police seized his phone in London",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-10T06:14:18Z",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-10T06:13:37Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Restore councillor raised concerns about antisemitism in party while trying to defect",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-10T06:10:03Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqe87pkxd226o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-10T05:19:58Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
    "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-10T05:00:00Z",
-   "link": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered"
+   "topic": "ai",
+   "published": "2026-12-10T15:00:00Z",
+   "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
   },
   {
-   "title": "Watch: A close up look at the four Turner Prize contenders",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-10T04:55:22Z",
-   "link": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss"
+   "title": "Gatwick Airport announces £7bn investment",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-10T14:54:14Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "US inflation steady at 3.7% - here's what is happening with prices",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-10T14:37:50Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "source": "THE VERGE",
+   "topic": "ai",
+   "published": "2026-12-10T14:00:00Z",
+   "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+  },
+  {
+   "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-10T13:53:10Z",
+   "link": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people"
+  },
+  {
+   "title": "Man dies after becoming trapped underneath vehicle",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-10T13:51:14Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6205y90w4n4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Northampton gaming store foils burglars who stole £10,000 of rare Pokemon cards",
+   "source": "NORTHAMPTON CHRONICLE AND ECHO",
+   "topic": "pokemon",
+   "published": "2026-12-10T13:49:00Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGlIQ0lBOGhNSDk2MWUxU0luQmVSZ1ZhZzBYWHphczZmeW5kWEJPME9GRnc3YWVhVHZsTll1OHBHOEhhd096TkJCb1I0cm92WVNZYTZtb2NzSjJCdTRPRU10QW1Nc3pRTnRwZHVKQnNieDVRQWtMNHgzT0k2dlhubGNsSGxwZzRkLVExRDVjWnRpd1BycThMem02cjF1dFNJSk4zc3I2ZTQwYVJTS2V2d2NtdG1BamZGR3hpdndybl9CS3I5VEE?oc=5"
+  },
+  {
+   "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-10T13:26:22Z",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-10T12:55:00Z",
+   "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements"
+  },
+  {
+   "title": "Second terminal to reopen at Holyhead Port in the new year",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-10T12:09:06Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm1j6yxxwx49o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-10T11:52:00Z",
+   "link": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update"
+  },
+  {
+   "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-10T11:25:53Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-10T11:22:42Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Tax rebates to help councils clear up illegal waste sites",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-10T11:10:54Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-10T11:04:20Z",
+   "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots"
+  },
+  {
+   "title": "Boy, 17, charged with multiple child sex offences",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-10T11:01:01Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy90dvwdwzo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-10T03:59:52Z",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-10T10:10:25Z",
    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-10T03:04:24Z",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+   "title": "Elephants join search for Indian tiger on the loose for six days",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-10T09:53:36Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-   "source": "THE VERGE",
+   "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-10T09:33:50Z",
+   "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios"
+  },
+  {
+   "title": "Clement among nominees for November manager award",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-10T08:30:03Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmzxv2917px8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "source": "BBC TECH",
    "topic": "tech",
-   "published": "2026-12-10T00:45:02Z",
-   "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott"
+   "published": "2026-12-10T08:18:07Z",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
@@ -177,67 +450,11 @@
    "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-10T00:30:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-10T00:28:17Z",
-   "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Why this super El Niño is raising new questions about our changing climate",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-10T00:27:23Z",
-   "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "What can Germany's far-right AfD do with its new power in the east?",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-10T00:26:50Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Ram raiders target luxury Knightsbridge store ‘to steal £50,000 of Pokemon cards’",
-   "source": "LONDON EVENING STANDARD",
-   "topic": "pokemon",
-   "published": "2026-12-10T00:13:01Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkptMzI0ZWprY3lLYnE5aU5OMUFSbFVzZndRVFlFVTZqR25lZzI3OGVjSVRpYXRvazE2NVdOWWpBNGhPb3hWUEpvT19zdzhORUQ3c1dBdjdJUTh4V2J0cVJ3SFRCRV9nSThMZEZCVG1zdUkzVzRZMS1KbEN2Uk5hSmR0VEF1Q1RlWUxYbzZ0Yy1YWWNuXzBJcEJKWnQwQQ?oc=5"
-  },
-  {
-   "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-10T00:00:10Z",
-   "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
    "source": "THE VERGE",
-   "topic": "tech",
+   "topic": "ai",
    "published": "2026-12-09T23:19:04Z",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-  },
-  {
-   "title": "Can $34,000 buy you a decent job in China? This family thought so",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-09T23:05:22Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Dune: Part Three ends the trilogy in breathtaking form",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-09T22:00:00Z",
-   "link": "https://www.theverge.com/entertainment/1052942/dune-part-three-review"
   },
   {
    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
@@ -245,76 +462,6 @@
    "topic": "ai",
    "published": "2026-12-09T21:15:28Z",
    "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
-  },
-  {
-   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-09T21:05:59Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-09T21:02:37Z",
-   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Just how shady is Trump’s Nvidia stock?",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-09T21:00:00Z",
-   "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia"
-  },
-  {
-   "title": "The Verge’s 2026 gift guide for dads",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-09T20:30:00Z",
-   "link": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026"
-  },
-  {
-   "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-09T20:19:10Z",
-   "link": "https://www.eurogamer.net/gta-6-online-summer-2027"
-  },
-  {
-   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-09T19:19:54Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-09T19:13:00Z",
-   "link": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards"
-  },
-  {
-   "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-09T19:12:10Z",
-   "link": "https://www.eurogamer.net/twin-peaks-the-game-announced"
-  },
-  {
-   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-09T19:05:08Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Here's everything announced in December's big Day of the Devs showcase",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-09T18:45:00Z",
-   "link": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026"
   },
   {
    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -331,137 +478,11 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMbEdtd3ZnWFhOVnZCMG9ZeEJ6UUs2S0cyVFNBcXcxY2dlTUg5bDl3VkZpUnhhdktHRm5OSWw4RG43d1NuenBsM3J3emQ0dmx3eDJ6a0lybUg1dUNEbWQ2QmFuTFBkU2M?oc=5"
   },
   {
-   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-09T17:45:48Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Here are our PS Plus Premium and Extra games for December",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-09T17:45:40Z",
-   "link": "https://www.eurogamer.net/playstation-plus-december-2026-games"
-  },
-  {
-   "title": "The transition to post-quantum cryptography is urgent but confusing",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-09T17:34:17Z",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
-  },
-  {
    "title": "Ram raiders target luxury Knightsbridge store ‘to steal £50,000 of Pokemon cards’",
    "source": "AOL.CO.UK",
    "topic": "pokemon",
    "published": "2026-12-09T17:18:33Z",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYUZJZ21VbVF4eWtLVEVnLTc2MENWbWgzYlVfdFctWklqZm9RdjVEeDQzQXp6ZExKem5RUExBdy1IZXlpUVZoMHNlTklnY2hUeXIyUUM4UmhBdDFLWmpsNmFySkdGVDB5TkF3emRveGtXUUJkTDlVeUJFbUk1YWxyaw?oc=5"
-  },
-  {
-   "title": "Why are Pokemon cards so valuable? Inside the multibillion-dollar collectables market",
-   "source": "THE NATIONAL",
-   "topic": "pokemon",
-   "published": "2026-12-09T16:15:20Z",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORWYxbGpTS3dxdnJOcm10RHkyemVtNjEyN1I0ZndUbzlYNkN4b3pHaWw3Ul9sdDB5VUtZc21jZnJRVjhhbjRMYUNLd0p1aWFzNURLVFU0Z1QzRHlwem5ITTJac1ZGMW94WC1Td0R1Q01sMEIyQjloZW9QSFNaX014S1BIaW8xb2haa3VFWkdZeTNGZVVxSzFkemphcTVhOFhoLXo3ZC00SWRBdi1SLXVFdmIwYnhabVBtcVF3RmllbnJjdnNqMVlnanpUaFV5eGd6NUM5NDlxUHRuMURrS3JzcUZjcFJ5NlB1?oc=5"
-  },
-  {
-   "title": "Elephant grave offers rare glimpse into life of early humans",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-09T16:15:16Z",
-   "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Ram raiders steal Pokemon anniversary cards in Knightsbridge robbery",
-   "source": "THE NATIONAL",
-   "topic": "pokemon",
-   "published": "2026-12-09T15:05:15Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzhYLTRLV3B2dnJUaDRfdzhKTW55aTk3WXNxNFQyck1UZW5ITzZudEV3VnN5cHRuVnViQTNQR3NUelNYNHlMYzJuTFRHeTV6MUJtTXdxNTZFNG1VMFd3TVFkbGRCd3hPMUNVOEpOWjRmVFFvZ3oweW5uZFpmcEg3b3NRaDBkY1RqWnY3SV9pSzdJbXhBX0Nvb1g1dUNITVVtbnpnc2pHM2hHQlQtYnFMNy1iV1BkYU9BRmNMZFF3?oc=5"
-  },
-  {
-   "title": "Pokemon cards stolen in London shop ram-raid",
-   "source": "THENATIONALNEWS.COM",
-   "topic": "pokemon",
-   "published": "2026-12-09T14:42:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVjMwalp3Rm1EbmlScjJtMHZ3Qmh4cWt5VVR3VUdKR251a1liYkpUOUdKOW5qZ3c3eHFtdXpNNnltZE1hdThOU1JraVJ2czA4X3RHVHV6czNUc1JqY01YbXc0VDFfLW9pNlcxamRoTllEcU5DMmJLR2N0M1JLYW5ibU5yN1FieGZubWRvWE9MNVBPQlN5N2Jn?oc=5"
-  },
-  {
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-09T14:30:00Z",
-   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-  },
-  {
-   "title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-09T13:15:30Z",
-   "link": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report"
-  },
-  {
-   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-09T13:09:45Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-09T13:08:04Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-09T12:00:00Z",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
-  },
-  {
-   "title": "Tiny footprints lead to new nests of the elusive dormouse",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-09T11:25:28Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmz742w13v29o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-09T10:44:41Z",
-   "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-09T06:04:41Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-09T01:21:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "A resurgence for the soap that grows on trees",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-09T00:00:08Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-08T21:31:00Z",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
   },
   {
    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -478,32 +499,11 @@
    "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
   },
   {
-   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-08T19:40:46Z",
-   "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
-  },
-  {
    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
    "source": "ARS TECHNICA",
    "topic": "ai",
    "published": "2026-12-08T19:22:29Z",
    "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
-  },
-  {
-   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-   "source": "ARS TECHNICA",
-   "topic": "ai",
-   "published": "2026-12-08T17:53:05Z",
-   "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
-  },
-  {
-   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-   "source": "ARS TECHNICA",
-   "topic": "ai",
-   "published": "2026-12-08T17:14:00Z",
-   "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
   }
  ]
 }
