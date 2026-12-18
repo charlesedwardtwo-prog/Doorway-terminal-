@@ -1,26 +1,89 @@
 {
- "updated": "2026-12-18T00:15:51.230630Z",
+ "updated": "2026-12-18T05:42:16.716946Z",
  "items": [
   {
-   "title": "Amazon versus Walmart – the race for faster delivery",
+   "title": "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-18T05:31:48Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
    "source": "BBC TECH",
    "topic": "tech",
+   "published": "2026-12-18T03:17:44Z",
+   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-18T02:38:57Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-18T02:13:28Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-18T02:02:10Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-18T02:01:55Z",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+  },
+  {
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-18T00:34:48Z",
+   "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-18T00:32:48Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "New Pokemon TCG Flowing Fists Card Revealed",
+   "source": "OPENCRITIC",
+   "topic": "pokemon",
+   "published": "2026-12-18T00:19:05Z",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNDZNdk5QRDUzeEhaM2hxcVJ4T1VJS2xseHI3RjE1WF85cEs3Ulo4OGpyQ3ZMamdKQmE4S2RfWHhneXFlMC12UVF3TS1yTVROTlRaR2lpUXYyeVdhTjl1RmlpSlJ2YUN1VVJKSnpnclh2cnBDaE9KMDhtd3VXRUxxSVJ3WQ?oc=5"
+  },
+  {
+   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-18T00:17:57Z",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "source": "BBC NEWS",
+   "topic": "world",
    "published": "2026-12-18T00:02:50Z",
    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Why some cyclists run red lights - and what could stop them",
-   "source": "BBC BUSINESS",
-   "topic": "business",
+   "source": "BBC NEWS",
+   "topic": "uk",
    "published": "2026-12-18T00:01:55Z",
    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-17T23:57:19Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -28,13 +91,6 @@
    "topic": "tech",
    "published": "2026-12-17T23:52:44Z",
    "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
-  },
-  {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-17T23:22:33Z",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -107,13 +163,6 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-17T22:13:02Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
    "source": "THE VERGE",
    "topic": "tech",
@@ -149,23 +198,16 @@
    "link": "https://www.bbc.co.uk/news/articles/cr9300kjzlqvo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "I’ve tested many Switch 2 controllers, and these are the best",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-17T21:00:00Z",
-   "link": "https://www.theverge.com/tech/791574/best-switch-2-controllers"
-  },
-  {
    "title": "BBC Inside Science",
    "source": "BBC SCIENCE",
    "topic": "science",
    "published": "2026-12-17T21:00:00Z",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss"
+   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "source": "BBC NEWS",
-   "topic": "world",
+   "source": "BBC SCIENCE",
+   "topic": "science",
    "published": "2026-12-17T20:51:07Z",
    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
   },
@@ -184,20 +226,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Medics viewed tiger attack victim's body without permission, inquest told",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-17T20:27:27Z",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-17T19:25:59Z",
-   "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
    "source": "ARS TECHNICA",
    "topic": "ai",
@@ -212,18 +240,18 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
   },
   {
+   "title": "Moment five crooks caught raiding warehouse to steal valuable Pokemon cards",
+   "source": "ISLANDERNEWS.COM",
+   "topic": "pokemon",
+   "published": "2026-12-17T18:42:44Z",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRXNpNS01SEM3NUlTNXk1MzA5LUZneEc0UWtZeDMwUmtFcTRybGd2RnMybmFBWEdoVE1Qd1dPdHI1YWdiQXVPNW1iTDhuckFDTHNBcFFySl9XMVhXSzc4QkRRUDJvenpGdUt1M2RMODJDWjBiZHlSNl9TUUNVYTd1Z1ZrTUVHS1N3TzlqQzdnZ1VpX2t1VUtoalhYdXpFemVNSEFjMlhWNngwUnJUQjRXbi1ZT1UyV1VPemhBWFRYNlJzN2JjZXl4bWdTUTJuQkw5U1BwX2ZlZnkwcjM2RU5hdlNXRjBOZXI0VW5lamhaekxVTzJnRy0wN0lB?oc=5"
+  },
+  {
    "title": "Christmas joy for Poundland workers after jobs are saved",
    "source": "BBC BUSINESS",
    "topic": "business",
    "published": "2026-12-17T18:35:47Z",
    "link": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-17T18:26:09Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "You can use Claude to dictate text in other apps and websites now",
@@ -233,11 +261,11 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
   },
   {
-   "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-17T17:46:04Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+   "title": "Pokemon TCG: Enhanced 2-Pack Blister (Flygon, Goodra & Kommo-o) Revealed",
+   "source": "POKEGUARDIAN",
+   "topic": "pokemon",
+   "published": "2026-12-17T17:59:36Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlpwVVBnY1BjaHowenc5ckcyVHJHd3hRS3FoS2JoeFdrSVlqeHQ5WEk0eEc5ZnFyYmVWbmJMamtjZkx3YVB5RlpZU0JocDJSQlBpb3laM002SnlpWW51ZFhfQV8zSE0tT0dvVXJITExDR2o4SlJ1VFVDcWlkdzBaNzBFUlBpWEFsaXN5MUlubmJsdnVtTHc4dWhvUWRiMXMxMW5ES1JR?oc=5"
   },
   {
    "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
@@ -259,13 +287,6 @@
    "topic": "gaming",
    "published": "2026-12-17T17:00:00Z",
    "link": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview"
-  },
-  {
-   "title": "Pokemon TCG: Stacking Tin (Q1 2027) Revealed",
-   "source": "POKEGUARDIAN",
-   "topic": "pokemon",
-   "published": "2026-12-17T16:39:36Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2pWTjltbEs5OWRwYTRHRllEZGZOUlZ6b3VXeHhNYXJ6dkVPeTRnMm9Id09SVE5ERFdLa3dzRFNOWjYzb2FVS05qS0NTY3ViNVlOMUh4VGIzb1JBZV9WZGFQekVrVl9HZ2pBVkR6cWJ3SDNzWnRUT21yVUd3Ml91T2hYTU8?oc=5"
   },
   {
    "title": "Five countries first to receive cash from UN loss and damage climate fund",
@@ -301,13 +322,6 @@
    "topic": "local",
    "published": "2026-12-17T14:54:53Z",
    "link": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "TCG Pocket Legend of the Silver Ocean ex Card Analysis",
-   "source": "POKÉMON GO HUB",
-   "topic": "pokemon",
-   "published": "2026-12-17T14:20:44Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEM2Vnh4bV9naGtTTmszSzBZT1R6LVZhcWNXZmJvZ3R4OTVaazRBRWJyQ09DS2lXYmtYUzRXVmlZNjZXaXlmT0hjY2FrXzhzRUl0N2VwNmlUMzdRUFhjaTJfdmZjN0dxZ0VvQ1JQd1RHb3ZUdlE0QThucVEtU25zc2cwNHd6a2xHQWZHM2tLWjloYWFYdHFWVUNyNnNHYlppQ3hWeEstR29YeTIydWc?oc=5"
   },
   {
    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -350,6 +364,13 @@
    "topic": "pokemon",
    "published": "2026-12-17T13:51:40Z",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yeExGQmlHUnVqQlRwelBDLXVMc0g5a0xPbzM5X1pFMHVnRXRCQXdrT1RZV2RMOUI3ckFLcm95MzdUMzc4VTN5VzhBbUpYV2ZWQWk3eTJNVjdybjAxQmdXNUd2MzQ4WE44aEt4Ym9CbmptcURlb3poTjRGYUg?oc=5"
+  },
+  {
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-17T13:43:08Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
@@ -429,20 +450,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "GPS tracking rules unveiled after Pokemon Center killing",
-   "source": "朝日新聞",
-   "topic": "pokemon",
-   "published": "2026-12-17T10:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40Unp3LUxIN290bTR6bXpPZjNwSmJycm10clNRMmROaHNjblBoMFBEWmtOQkdhdVpRVkVUR2ZMYm9vLTVGUjZ0dWlIUENHRGJjQVcwN2tR?oc=5"
-  },
-  {
-   "title": "2026 will be UK's hottest year on record",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-17T07:12:25Z",
-   "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "NHS funds more urgent dentistry in rural counties",
    "source": "BBC NORFOLK",
    "topic": "local",
@@ -455,13 +462,6 @@
    "topic": "local",
    "published": "2026-12-17T06:21:34Z",
    "link": "https://www.bbc.co.uk/news/articles/cwn83m71y2lpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-17T03:28:01Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
