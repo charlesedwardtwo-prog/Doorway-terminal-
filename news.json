@@ -1,12 +1,61 @@
 {
- "updated": "2026-12-25T16:06:04.905286Z",
+ "updated": "2026-12-25T21:24:30.739426Z",
  "items": [
+  {
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-25T21:15:05Z",
+   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-25T21:14:34Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-25T19:26:38Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "UK sees one of its mildest Christmas Days on record",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-25T19:24:16Z",
+   "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Strictly Come Dancing crowns its Christmas champions",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-25T18:38:38Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-25T16:09:00Z",
+   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+  },
   {
    "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
    "source": "BBC NEWS",
    "topic": "uk",
    "published": "2026-12-25T15:33:54Z",
    "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-25T15:19:36Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Watch: The King's Christmas message in full",
@@ -37,20 +86,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-25T13:26:26Z",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-25T13:03:48Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
    "source": "THE VERGE",
    "topic": "tech",
@@ -58,25 +93,18 @@
    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
   },
   {
-   "title": "Royals attend Christmas Day church service without Queen Camilla",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-25T12:35:46Z",
-   "link": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Hundreds brave wintery waters for Christmas Day dips",
-   "source": "BBC NEWS",
-   "topic": "uk",
+   "source": "BBC NORFOLK",
+   "topic": "local",
    "published": "2026-12-25T12:21:04Z",
    "link": "https://www.bbc.co.uk/news/articles/cmy00nllz017o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Ignore talk of a divided society, Archbishop of Canterbury says",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-25T12:09:34Z",
-   "link": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss"
+   "title": "Pokemon Card Trading on Kream Jumps 217-Fold in Second Half",
+   "source": "SEOUL ECONOMIC DAILY",
+   "topic": "pokemon",
+   "published": "2026-12-25T12:14:40Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeTBlTmhDUUFwVlFsRDJQSUlsYUVCZFNXOWYwWkVrWEJyaFZZUEdrMWtYNExTd0hBZDB6NGNoME5FSkY2NjVlM3ItTjVKN0xmTkpmcXMtWkpVMTIzZDRYV2czNGdjekx3ektGVEkzMmM2MGt3dlBIYVZfa3N1S3BYQXJxd0FBWUtHZ3JhYjViRjBmclpVallHVU1WRXZPdzMtU1pfWg?oc=5"
   },
   {
    "title": "When England's players held a Christmas panto",
@@ -119,6 +147,13 @@
    "topic": "science",
    "published": "2026-12-25T09:14:22Z",
    "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Shoppers push, clash over limited Pokemon cards at Costco in NYC | Tap to know more | Inshorts",
+   "source": "INSHORTS",
+   "topic": "pokemon",
+   "published": "2026-12-25T09:09:35Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQWNfMldlRWhkb21WTWxFRldsY0RQbk5XbTVqM0lmRXJKRFhiN2RFbW83Q01hME82bjlkdXhpeDhJOU1zdFc2T2F4TUF6aExwWGRSVzlMMWN1UE1Wb2dxNEFlbWVEODdFT3dpalRJcUhHZzQ2RHRlSEgwWW12SzVXcnBYNFQtVVdhMHc3ZC1yaWZrQXJfSnVFSVZhU1ljRmtydk12UVB3Y2RIalHSAbABQVVfeXFMTW9naXNBVExkbDJuY3FYN3pka0hRY0ZDeFFmVURWSUY5QTcwVmxuMUVScnVPZmVfQVR2UkNBM0xHclBQMnEtOWRzZFJXNE5jN2VhZ25sdUsyM1l5dXk2WF9vT014YXlhWW9zZ1g0NGstNC1Xd091Y2s5R21uSm45dE1LOG5HSzFVNFFiRkVmWndJYVR1MzZLSFM3ZTdPSHQwc3Z1WWVOckRyTEI4STl2OTk?oc=5"
   },
   {
    "title": "The 26 best sports photos of 2026 - and the stories behind them",
@@ -170,11 +205,25 @@
    "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
   },
   {
+   "title": "Two People in Their 20s Receive Suspended Sentences for Stealing 40 Million Won Worth of Pokemon Cards",
+   "source": "재경일보",
+   "topic": "pokemon",
+   "published": "2026-12-25T05:45:05Z",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EM0RPclBURk5wbGtpUzlJNFFwY2V6bi1jX0FMamE2dmwtaV9jX1FId1FJRXU4Rm5MbzNfcGowdXhpUnFQaDBCWUhGc2VYNkZ5cEI5a1JGVGVRMG1Oek16LTBR?oc=5"
+  },
+  {
    "title": "East of England Christmas news quiz 2026",
    "source": "BBC NORFOLK",
    "topic": "local",
    "published": "2026-12-25T05:41:18Z",
    "link": "https://www.bbc.co.uk/news/articles/cm3vgqg9rv39o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Two men receive suspended sentences for stealing 840 Pokemon cards worth nearly US$40,000 in South Korea",
+   "source": "THE STAR",
+   "topic": "pokemon",
+   "published": "2026-12-25T05:40:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWERRSWk5TVJSeWVxaW5fOHliZ0Z6NVQxdV9yY0ZJb1ZiNlUtUV9iY2l5SjBVcHJCUjRfdXl1dVlYbEJPakdoOTJpZ3BYUzk2NUdpaVgwTXYxcGdIWGs3YnJGTkxJMDdHVXNCTGN1STdyOUZmYlJUZmhTUE5tWHRKS3g5LVA2VC1PLVdMZjBWc1l6b191a1R5RjRkc1hlQUQ1cFBGNXJXYjdXMVdsRW03SVpkWTJyZm8xdlp6NkRvNjZsNmhLRW5hcGx2S0JJMXdvcGRmTWF2dTVlb25TYXNJS1BqSlRQeWhDZ0lKWEFsRE5YOW1QcWtoUA?oc=5"
   },
   {
    "title": "Owner of 'best beach hut' explains Britain's obsession with them",
@@ -191,25 +240,25 @@
    "link": "https://www.bbc.co.uk/news/articles/cmwyyl9wyqp4o?at_medium=RSS&at_campaign=rss"
   },
   {
+   "title": "Two men get suspended sentences in South Korea for stealing 840 Pokemon cards worth $40,000",
+   "source": "THE STRAITS TIMES",
+   "topic": "pokemon",
+   "published": "2026-12-25T03:45:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEt3Rnh0RF9TcGhUTTdZTUlPWlYwYnM1d2U2NWd4Q2ZqSXAyYk5IQV9mQTFMMmV4bHBKVFFiR3daQlJOMkVsdVBDOGJXc3lCS1BtQTlTV2hBNU1lU1plQU9XdWUyNVB5dFdkSlBhVjRBTUpCR0ZUZE04dnJiR3FwYVdHSkdKYlVqR1ZqUXB1UXlqMGx0cDlWS29BYUZlREtPNUw1SnZtNGJjemVaaHNkZDJDNFhNWDNBUGxaWi1LdUVUaXNRalJYdGRpN0s3UQ?oc=5"
+  },
+  {
+   "title": "Two men get suspended sentences for stealing 840 Pokemon cards worth W40m",
+   "source": "THE KOREA HERALD",
+   "topic": "pokemon",
+   "published": "2026-12-25T01:45:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DUHFfUkpwSmdtUXljWnotSXFpY0RfcWZGa0lRMVFteHNKc3ZWeUJNUlMtNGN6dUw0d0lMTEx3SU94OFZhaXpzRFd6SjVwUUItM0EzblR1aw?oc=5"
+  },
+  {
    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "source": "BBC SCIENCE",
    "topic": "science",
    "published": "2026-12-25T01:21:15Z",
    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-25T00:22:28Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "The Nairobi roundabout home to 50 churches",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-25T00:09:13Z",
-   "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "DR Congo floods kill at least 115 in Kinshasa",
@@ -357,13 +406,6 @@
    "topic": "gaming",
    "published": "2026-12-24T09:55:40Z",
    "link": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns"
-  },
-  {
-   "title": "Detectorist's gold coin deemed treasure after row",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-24T06:27:58Z",
-   "link": "https://www.bbc.co.uk/news/articles/cx055g4zvmj7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
