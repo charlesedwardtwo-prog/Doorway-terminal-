@@ -1,68 +1,145 @@
 {
- "updated": "2026-12-30T18:19:40.502673Z",
+ "updated": "2026-12-30T23:51:44.528843Z",
  "items": [
   {
-   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "title": "Match of the Day: Premier League highlights",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-31T00:06:04Z",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-30T23:45:38Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-30T23:21:24Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The 'quiet' Indian films that made a mark in 2026",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-30T23:17:53Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-30T23:15:21Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Liverpool score five as they fight back to beat 10-man Villa",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-30T23:10:31Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-30T23:08:07Z",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "The EPA won’t pull the plug on its online archive just yet",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-30T22:59:07Z",
+   "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+  },
+  {
+   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
    "source": "BBC SCIENCE",
    "topic": "science",
+   "published": "2026-12-30T21:31:57Z",
+   "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-30T21:03:27Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-30T20:19:05Z",
+   "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-30T19:59:03Z",
+   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'Giant of Northern Soul' Russ Winstanley dies",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-30T19:39:41Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-30T19:17:46Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-30T18:49:24Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Fifteen taken to hospital after tower block fire",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-30T18:40:02Z",
+   "link": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-30T18:35:33Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Trump signs ban on prediction market gambling involving war and death",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-30T18:25:25Z",
+   "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+  },
+  {
+   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "source": "BBC NEWS",
+   "topic": "world",
    "published": "2026-12-30T18:09:22Z",
    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Devine 'just couldn't give anymore' at Glens",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-30T18:04:42Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj200xrx0rxgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-   "source": "BBC NEWS",
-   "topic": "world",
+   "source": "BBC TECH",
+   "topic": "tech",
    "published": "2026-12-30T18:02:06Z",
    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-30T17:50:01Z",
-   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-30T17:46:28Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Loughnane beats McCoy's calendar year winners record",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-30T17:43:41Z",
-   "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-30T17:35:51Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "I expected more from Scarlets squad - boss Davies",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-30T17:22:50Z",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxr55d4j9vnno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Car leaves path of destruction in Colorado craft store crash",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-30T17:22:24Z",
-   "link": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Former deputy head charged with drug trafficking",
@@ -79,20 +156,6 @@
    "link": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
   },
   {
-   "title": "Ruthless Anderson books spot in 11th quarter-final",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-30T17:08:28Z",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Bristol City appoint Oxford's Ramsey as head coach",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-30T17:00:58Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Family sentenced for keeping 84 dogs in squalor",
    "source": "BBC NEWS",
    "topic": "uk",
@@ -101,17 +164,10 @@
   },
   {
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "source": "BBC NEWS",
-   "topic": "world",
+   "source": "BBC BUSINESS",
+   "topic": "business",
    "published": "2026-12-30T16:27:31Z",
    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "'Giant of Northern Soul' Russ Winstanley dies",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-30T16:27:22Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
@@ -119,13 +175,6 @@
    "topic": "gaming",
    "published": "2026-12-30T16:14:20Z",
    "link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data"
-  },
-  {
-   "title": "Man charged with murder of his mother in south-east London",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-30T15:34:27Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -140,13 +189,6 @@
    "topic": "tech",
    "published": "2026-12-30T15:23:46Z",
    "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
-  },
-  {
-   "title": "'We'll see if I come back' - Smith's uncertain future",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-30T15:16:28Z",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
@@ -177,20 +219,6 @@
    "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
   },
   {
-   "title": "Teen who murdered ex-girlfriend with rock in woodland set for parole hearing",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-30T13:58:13Z",
-   "link": "https://www.bbc.co.uk/news/articles/cjy55n5xrlrxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Mum gives birth on Christmas Day for second year running",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-30T13:32:16Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckn99v0r0z3go?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
    "source": "THE VERGE",
    "topic": "tech",
@@ -214,12 +242,12 @@
   {
    "title": "The year AI hacked it all",
    "source": "THE VERGE",
-   "topic": "tech",
+   "topic": "ai",
    "published": "2026-12-30T12:00:00Z",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
   },
   {
-   "title": "Pokemon TCG's Valentine's Box Will Introduce A New Holofoil Type",
+   "title": "Pokemon's Valentine's Box Will Include A New Type Of Card",
    "source": "THEGAMER",
    "topic": "pokemon",
    "published": "2026-12-30T11:41:11Z",
@@ -235,7 +263,7 @@
   {
    "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
    "source": "THE VERGE",
-   "topic": "tech",
+   "topic": "ai",
    "published": "2026-12-30T11:00:48Z",
    "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
   },
@@ -317,6 +345,13 @@
    "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
   },
   {
+   "title": "pokemon tcg unboxing 30 : Kyogre knock out collection",
+   "source": "YOUTUBE",
+   "topic": "pokemon",
+   "published": "2026-12-30T01:30:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Db0xrTlZTQ3B5bDd0QnpwTnJSZVl2VVdOcS1VazBtaWdhTzE3RmExb1Z1aS1mQl90bGFVYlE4VDA3cl9aMTN6X1lHbndUblItZGpUQ2RXZkN3UURh?oc=5"
+  },
+  {
    "title": "The end of the world? Why some experts are worried - and others aren't",
    "source": "BBC BUSINESS",
    "topic": "business",
@@ -357,13 +392,6 @@
    "topic": "business",
    "published": "2026-12-29T16:18:28Z",
    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Japanese indicted in case of stolen Pokemon cards",
-   "source": "TAIPEI TIMES",
-   "topic": "pokemon",
-   "published": "2026-12-29T16:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UTXR4N1VMMHdjSnZMZU1lelJfVWF4TEJSMklweFdQQTNSOUcxcmNCdVdReHZhV3Y3dlhPYi1WUkNiRmRCUTlfY1E5ZnlCZlRoVlRUcmltTG9FcnpRWVFQZDdMaXZUREcyRmFLTVpibUFhZkxmclNQV3R3?oc=5"
   },
   {
    "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
@@ -415,13 +443,6 @@
    "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
   },
   {
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-29T11:11:29Z",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-  },
-  {
    "title": "Man who sofa surfed for two years calls for housing action",
    "source": "BBC BUSINESS",
    "topic": "business",
@@ -429,25 +450,11 @@
    "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Cost of living increases debt concerns",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-29T06:28:44Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
    "source": "BBC TECH",
    "topic": "tech",
    "published": "2026-12-29T01:44:59Z",
    "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-28T15:13:10Z",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
   },
   {
    "title": "2026 was the year that AI changed security forever",
@@ -462,13 +469,6 @@
    "topic": "tech",
    "published": "2026-12-28T03:37:58Z",
    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Indian courts have more than 50 million pending cases - can AI help?",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-28T00:20:31Z",
-   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
