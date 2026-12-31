@@ -1,19 +1,250 @@
 {
- "updated": "2026-12-31T04:21:13.898498Z",
+ "updated": "2026-12-31T12:34:48.318909Z",
  "items": [
   {
-   "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
+   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-31T12:34:04Z",
+   "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Teen dies and passengers hurt in car and bus crash",
    "source": "BBC NEWS",
    "topic": "uk",
-   "published": "2026-12-31T04:15:32Z",
-   "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
+   "published": "2026-12-31T12:31:08Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-31T12:06:55Z",
+   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "WRU optimistic but expects more financial losses",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-31T12:03:05Z",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjvggp1k74zyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Arsenal's Dowman signs first professional contract",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-31T12:01:21Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Man Utd have clicked under Pochettino - Mainoo",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-31T12:00:37Z",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "2026’s biggest power play",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-31T12:00:00Z",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+  },
+  {
+   "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+   "source": "THE VERGE",
+   "topic": "tech",
+   "published": "2026-12-31T12:00:00Z",
+   "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
+  },
+  {
+   "title": "Who makes our pundits' Lions women XV?",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-31T11:55:47Z",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-31T11:53:09Z",
+   "link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-31T11:49:13Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-31T11:32:40Z",
+   "link": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special"
+  },
+  {
+   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-31T11:25:36Z",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Yellow weather warning for icy surfaces across NI on NYE",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-31T11:20:21Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-31T11:19:18Z",
+   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-31T11:08:35Z",
+   "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-31T11:04:17Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "What were the most-read Scottish sport stories of 2026?",
+   "source": "BBC SPORT",
+   "topic": "sport",
+   "published": "2026-12-31T11:04:13Z",
+   "link": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
    "source": "BBC NEWS",
    "topic": "world",
-   "published": "2026-12-31T04:03:45Z",
+   "published": "2026-12-31T10:52:37Z",
    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-31T10:50:55Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-31T10:26:02Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-31T10:13:20Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "source": "BBC NEWS",
+   "topic": "uk",
+   "published": "2026-12-31T10:11:44Z",
+   "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+   "source": "EUROGAMER",
+   "topic": "gaming",
+   "published": "2026-12-31T10:00:00Z",
+   "link": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind"
+  },
+  {
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-31T09:21:59Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "source": "BBC NEWS",
+   "topic": "world",
+   "published": "2026-12-31T08:35:33Z",
+   "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Bet365 boss gets £276m payout but profits fall",
+   "source": "BBC BUSINESS",
+   "topic": "business",
+   "published": "2026-12-31T08:11:04Z",
+   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "source": "BBC TECH",
+   "topic": "tech",
+   "published": "2026-12-31T07:20:23Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-31T06:52:41Z",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "East of England New Year's Eve quiz",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-31T06:49:26Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p2lwxn94o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "How UK's best place to live is reaping the rewards",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-31T06:32:59Z",
+   "link": "https://www.bbc.co.uk/news/articles/c3zxvvp4jvpzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "MBE for campaigner who got menopause on curriculum",
+   "source": "BBC NORFOLK",
+   "topic": "local",
+   "published": "2026-12-31T06:31:45Z",
+   "link": "https://www.bbc.co.uk/news/articles/cr899y9vvx8zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "Astronaut wants to inspire more girls into space",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-31T06:14:43Z",
+   "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "What hit the headlines in Sussex this year?",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-31T06:13:34Z",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "title": "How heatwaves are causing mass fish deaths",
+   "source": "BBC SCIENCE",
+   "topic": "science",
+   "published": "2026-12-31T06:10:39Z",
+   "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Flower City Collectibles owner injured in armed robbery over Pokemon cards on East Main",
@@ -23,109 +254,25 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzJNY1c3cG5KMGdrXzF0RW1NYk9DRFZ6U2lWN25wQjhycFhDSEsyeUc0R2trWDRtdGV5WHp6WmYyZWphdVdoSU9CX2poS0FUNHd6NERNSUpPa3V3QTNxbUJmLXBCU0lrVENlWWFZRXVwbHk5Y0ppRWZJZDMzYUVDSXBaVnRwbkVQdk9XVWJ6ODRQZGt5V3hDNVgxZGE1ckVxUjViZFdWaHBTTlZCUEdOeVl4dEMxS3Rh?oc=5"
   },
   {
-   "title": "The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-31T03:00:20Z",
-   "link": "https://www.bbc.co.uk/news/articles/c60mm917zvlxo?at_medium=RSS&at_campaign=rss"
+   "title": "Flower City Collectibles owner injured in armed robbery over Pokemon cards on East Main",
+   "source": "13WHAM.COM",
+   "topic": "pokemon",
+   "published": "2026-12-31T03:46:06Z",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTjhJQlNMeU1QcjZKS2hYTml5SWxmb1pIdVQzTEdpZzBSYWlTdDFNWUUyUnhsMlFJelFCRFZWXzZjdjVuTFMxa1huQ3lFVFpVM2tRdlVTMDhMWlZQVVZCTUl6QUxpZlR1cU03V3FXd2dkMzlNS1djbDZlSUdibWZHRVZPQkU1WlZnX0xJU19KOE85cE1aOEVYZ2o2aC01YW9BbF9XZm0wcF9YOUU3VmhjcnpjNWExQnNZY1pjcEpfY2pKNmloNExhREU4VG1QdUVFVG56Y2tB?oc=5"
   },
   {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-31T02:19:56Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-31T01:57:48Z",
-   "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-   "source": "BBC NEWS",
-   "topic": "world",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "source": "BBC TECH",
+   "topic": "tech",
    "published": "2026-12-31T01:52:39Z",
    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "title": "Can the food we eat boost our mood?",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-31T01:18:06Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-31T01:16:09Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-31T00:58:09Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-   "source": "BBC NEWS",
-   "topic": "uk",
-   "published": "2026-12-31T00:10:50Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Who has made Troy's Premier League team of the week?",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-31T00:09:06Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Why Man Utd's January agenda hangs on Rashford's future",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-31T00:08:49Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "source": "BBC NEWS",
-   "topic": "uk",
+   "source": "BBC BUSINESS",
+   "topic": "business",
    "published": "2026-12-31T00:07:05Z",
    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-31T00:06:24Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-31T00:06:24Z",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-   "source": "BBC SPORT",
-   "topic": "sport",
-   "published": "2026-12-30T23:59:26Z",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "The 'quiet' Indian films that made a mark in 2026",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-30T23:17:53Z",
-   "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "The EPA won’t pull the plug on its online archive just yet",
@@ -133,20 +280,6 @@
    "topic": "tech",
    "published": "2026-12-30T22:59:07Z",
    "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
-  },
-  {
-   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-30T21:31:57Z",
-   "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "source": "BBC NEWS",
-   "topic": "world",
-   "published": "2026-12-30T21:03:27Z",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Trump signs ban on prediction market gambling involving war and death",
@@ -212,39 +345,11 @@
    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
   },
   {
-   "title": "Butterfly numbers booming in an 'unlikely spot'",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-30T14:14:11Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-   "source": "THE VERGE",
-   "topic": "tech",
-   "published": "2026-12-30T14:00:00Z",
-   "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
-  },
-  {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
    "source": "THE VERGE",
-   "topic": "tech",
+   "topic": "ai",
    "published": "2026-12-30T13:00:00Z",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-  },
-  {
-   "title": "Vancouver police issue warning after collectible shop loses $300,000 in Pokémon cards",
-   "source": "650 CKOM",
-   "topic": "pokemon",
-   "published": "2026-12-30T12:04:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2JJUTRCS01XdjN2OXFCX29tTzY3V0NBNDctNGxCemdhdzVlZENIaDBMektKdk9hZzBDRDVSdDJidzluZlR3Q0Z2STV1VS1wZnBRMmtKYmRCbHBGS0drT0dOc21lNnNUVFk3YmRnRGxucW4wclNaQjdIX01tMmlzXzY4bWg1T2NfQTlDdGNiN05mZDNfS1JoQlJ3MW40NWhiaF9xUk9rdGpnam9NbWVnTkk0WllyMUE?oc=5"
-  },
-  {
-   "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-30T12:01:59Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "The year AI hacked it all",
@@ -289,13 +394,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcTBsQ2J0NVRPUnpqdXJxU2NJZWVkUV9EY3ZoTmpBQUdELVFpTzR0Nkd2NVNUSEo2MEJUZ0Y1REtBZDMxQ3V5bDlvUXVKaWxRUnpzZ0xoSjBjRE1CcFhibTZ4WmY3azYyaTIzdjdDdktOeXF6V3lMaWN1MG04dWlhdG5YZ0s?oc=5"
   },
   {
-   "title": "New woodland on course for half a million trees",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-30T10:19:59Z",
-   "link": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
    "source": "EUROGAMER",
    "topic": "gaming",
@@ -303,25 +401,11 @@
    "link": "https://www.eurogamer.net/queens-domain-best-of-2026"
   },
   {
-   "title": "How raising cows taught city school kids about their food",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-30T07:25:07Z",
-   "link": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Young people have 'important part' in politics",
    "source": "BBC BUSINESS",
    "topic": "business",
    "published": "2026-12-30T06:38:21Z",
    "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "What is the state of wildlife and nature in the West?",
-   "source": "BBC SCIENCE",
-   "topic": "science",
-   "published": "2026-12-30T06:20:43Z",
-   "link": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "Where are Banksy's Spraycation artworks five years on?",
@@ -352,20 +436,6 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fRnVmdFROVW9GWG5qY1FGRnlPdGN5OGlIQkpIckdwWlNsRG1nSWpiZUlFanhHLS0tY3NXemtubVhjWUZ5dHFDWW0zeUY3ODBWSW5ESThBbjRwYmcwbmdJSm81MGprNWlkVXNON3RZWGtmUmh3THhLZDVOa0h0NzA?oc=5"
   },
   {
-   "title": "India's biggest corporate feuds that went public in 2026",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-30T01:40:10Z",
-   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-30T01:03:49Z",
-   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
    "source": "THE VERGE",
    "topic": "ai",
@@ -378,48 +448,6 @@
    "topic": "tech",
    "published": "2026-12-29T20:30:00Z",
    "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Tributes to 'caring' teenager who died in crash",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-29T16:51:44Z",
-   "link": "https://www.bbc.co.uk/news/articles/cmjrry0lqjjlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-29T16:18:28Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-29T15:52:10Z",
-   "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
-  },
-  {
-   "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-   "source": "EUROGAMER",
-   "topic": "gaming",
-   "published": "2026-12-29T15:14:20Z",
-   "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
-  },
-  {
-   "title": "Man trapped under car died from major chest injury",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-29T14:38:38Z",
-   "link": "https://www.bbc.co.uk/news/articles/cx9884l5p30go?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "Man dies after car hits tree and catches fire",
-   "source": "BBC NORFOLK",
-   "topic": "local",
-   "published": "2026-12-29T14:01:47Z",
-   "link": "https://www.bbc.co.uk/news/articles/cq7889mv8nyeo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "PlayStation has been training AI on your personal data for months",
@@ -436,39 +464,11 @@
    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
   },
   {
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "source": "THE VERGE",
-   "topic": "ai",
-   "published": "2026-12-29T13:00:00Z",
-   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-  },
-  {
-   "title": "Man who sofa surfed for two years calls for housing action",
-   "source": "BBC BUSINESS",
-   "topic": "business",
-   "published": "2026-12-29T07:10:17Z",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-29T01:44:59Z",
-   "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "title": "2026 was the year that AI changed security forever",
    "source": "ARS TECHNICA",
    "topic": "ai",
    "published": "2026-12-28T13:00:38Z",
    "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
-  },
-  {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "source": "BBC TECH",
-   "topic": "tech",
-   "published": "2026-12-28T03:37:58Z",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
